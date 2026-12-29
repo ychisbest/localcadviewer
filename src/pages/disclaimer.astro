@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+---
+
+<BaseLayout
+  title="Disclaimer — localcadviewer."
+  description="Accuracy and manufacturing disclaimer for measurements, volume calculations, and filament estimates on localcadviewer.com."
+  canonicalPath="/disclaimer/"
+  pageKind="support"
+>
+  <header class="support-header">
+    <div class="support-header-inner">
+      <a href="/" class="brand-mark">localcadviewer.</a>
+      <nav class="support-nav" aria-label="Primary navigation">
+        <a href="/">STEP Viewer</a>
+        <a href="/stl-viewer/">STL Viewer</a>
+        <a href="/stl-editor/">STL Editor</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="support-main">
+    <article class="support-card">
+      <h1>Disclaimer</h1>
+      <p>Last updated: December 29, 2026</p>
+
+      <h2>Measurement and estimate accuracy</h2>
+      <p>
+        Bounding box dimensions, two-point caliper readings, surface areas, part volumes, and
+        filament weight estimates are provided as fast practical references for everyday review and
+        quoting. Always verify critical manufacturing tolerances in your primary engineering suite
+        or physical inspection process before production machining or structural use.
+      </p>
+
+      <h2>3D printing estimates</h2>
+      <p>
+        Estimated filament grams and print times assume typical wall counts and infill ratios. Your
+        actual spool usage and duration will vary depending on slicer settings, supports, nozzle
+        diameter, and printer speed profiles.
+      </p>
+
+      <h2>No warranty</h2>
+      <p>
+        This service is provided on an "as is" basis without warranties of any kind. Always keep
+        unmodified copies of original customer or manufacturing files.
+      </p>
+    </article>
+  </main>
+
+  <SiteFooter />
+</BaseLayout>

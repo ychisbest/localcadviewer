@@ -1,0 +1,58 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+---
+
+<BaseLayout
+  title="Privacy Policy — localcadviewer."
+  description="How localcadviewer. handles your CAD files and privacy. All 3D viewing, measuring, editing, and exporting happens locally in your browser."
+  canonicalPath="/privacy/"
+  pageKind="support"
+>
+  <header class="support-header">
+    <div class="support-header-inner">
+      <a href="/" class="brand-mark">localcadviewer.</a>
+      <nav class="support-nav" aria-label="Primary navigation">
+        <a href="/">STEP Viewer</a>
+        <a href="/stl-viewer/">STL Viewer</a>
+        <a href="/stl-editor/">STL Editor</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="support-main">
+    <article class="support-card">
+      <h1>Privacy Policy</h1>
+      <p>Last updated: December 29, 2026</p>
+
+      <h2>Your CAD files never leave your device</h2>
+      <p>
+        Every .step, .stp, .iges, .stl, .obj, and .glb file you open on localcadviewer.com is read,
+        rendered, measured, edited, and exported directly inside your own browser window. We do not
+        upload, store, inspect, or retain your 3D models or drawings on any server.
+      </p>
+
+      <h2>Minimal usage counts</h2>
+      <p>
+        To keep the tool reliable, we record anonymous aggregate interaction counts such as page
+        visits, button actions, and error notices using a random identifier stored only in your
+        browser. We never collect your name, email address, file contents, or uploaded filenames.
+      </p>
+
+      <h2>Advertising</h2>
+      <p>
+        The main tool pages may display a clearly labeled sponsored placement below the 3D
+        workspace. Third-party ad partners may use standard browser requests to serve relevant ads
+        outside the workspace. Support pages do not show ads.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        If you have questions about this policy, email us at
+        <a href="mailto:contact@localcadviewer.com" style="color: #1d4ed8; font-weight: 500;">contact@localcadviewer.com</a>.
+      </p>
+    </article>
+  </main>
+
+  <SiteFooter />
+</BaseLayout>

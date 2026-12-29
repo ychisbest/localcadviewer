@@ -13,12 +13,17 @@ const active =
     <aside class="rec-shelf" aria-label="Sponsored recommendation">
       <div class="rec-strip" data-ad-slot="native-banner">
         <div id={ads.nativeBanner.containerId}></div>
-        <script
-          is:inline
-          async
-          data-cfasync="false"
-          src={ads.nativeBanner.scriptUrl}
-        ></script>
+        <script is:inline define:vars={{ scriptUrl: ads.nativeBanner.scriptUrl }}>
+          (function () {
+            var h = location.hostname;
+            if (h === '127.0.0.1' || h === 'localhost' || h === '::1') return;
+            var s = document.createElement('script');
+            s.async = true;
+            s.setAttribute('data-cfasync', 'false');
+            s.src = scriptUrl;
+            document.head.appendChild(s);
+          })();
+        </script>
       </div>
     </aside>
   )

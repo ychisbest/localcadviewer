@@ -1,0 +1,16 @@
+Third-Party Software Notices (localcadviewer.com)
+=================================================
+
+1. occt-import-js (GNU Lesser General Public License v2.1)
+   - Hosted separately as dynamically loaded static assets in /vendor/occt/.
+   - Full license text: /vendor/occt/license.occt-import-js.txt
+   - Corresponding source code: https://github.com/kovacsv/occt-import-js
+
+2. Open CASCADE Technology (GNU Lesser General Public License v2.1 with OCCT Exception)
+   - Used via occt-import-js above.
+   - Full license text: /vendor/occt/license.occt.txt
+   - Corresponding source code: https://github.com/Open-Cascade-SAS/OCCT
+
+3. three.js (MIT License)
+   - Source code: https://github.com/mrdoob/three.js
+   - License: https://opensource.org/licenses/MIT

@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+---
+
+<BaseLayout
+  title="Page Not Found — localcadviewer."
+  description="The page you requested could not be found on localcadviewer.com."
+  canonicalPath="/404.html"
+  pageKind="support"
+  noindex={true}
+>
+  <header class="support-header">
+    <div class="support-header-inner">
+      <a href="/" class="brand-mark">localcadviewer.</a>
+      <nav class="support-nav" aria-label="Primary navigation">
+        <a href="/">STEP Viewer</a>
+        <a href="/stl-viewer/">STL Viewer</a>
+        <a href="/stl-editor/">STL Editor</a>
+      </nav>
+    </div>
+  </header>
+  <main class="support-main">
+    <article class="support-card" style="text-align: center;">
+      <h1>Page not found</h1>
+      <p>That link does not exist on localcadviewer.com. Jump straight back into the viewer below.</p>
+      <p style="margin-top: 22px;">
+        <a href="/" class="action-btn primary" style="display: inline-flex; width: auto; padding: 0 20px;">
+          Open STEP Viewer
+        </a>
+      </p>
+    </article>
+  </main>
+  <SiteFooter />
+</BaseLayout>

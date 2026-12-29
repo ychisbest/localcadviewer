@@ -1,0 +1,14 @@
+# localcadviewer.
+
+> Free, browser-local 3D CAD viewer, print pre-check tool, and STL editor. Files never leave your device.
+
+## Core Tools
+- [STEP Viewer & Converter](https://localcadviewer.com/): Open .step, .stp, .iges, .stl, .obj, and .glb files locally. Toggle assembly tree bodies, slice along X/Y/Z section planes, measure two points in mm or inches, toggle solid/wireframe/X-Ray, and export clean .stl, .obj, or .glb files.
+- [STL Viewer & Print Pre-Check](https://localcadviewer.com/stl-viewer/): Inspect STL meshes locally with instant bounding box dimensions, triangle count, volume, surface area, build plate fit checks, and estimated filament grams and print time.
+- [STL Editor](https://localcadviewer.com/stl-editor/): Scale (by percent or target width), rotate, mirror, drop flat to build plate, and plane-cut STL meshes with undo and instant edited STL download.
+
+## Support
+- [Privacy Policy](https://localcadviewer.com/privacy/)
+- [Terms of Use](https://localcadviewer.com/terms/)
+- [Disclaimer](https://localcadviewer.com/disclaimer/)
+- [Contact](https://localcadviewer.com/contact/)

@@ -1,0 +1,118 @@
+---
+import type { RouteCopy } from '../lib/copy';
+
+interface Props {
+  data: RouteCopy;
+  showSlot?: boolean;
+}
+
+const { data } = Astro.props;
+---
+
+<main class="content-wrap">
+  <section class="section-block" aria-labelledby="page-heading">
+    <span class="section-eyebrow">{data.proofSection.eyebrow}</span>
+    <h1 id="page-heading" class="page-h1">{data.h1}</h1>
+    <p class="section-intro">{data.subtitle}</p>
+
+    <div class="proof-grid">
+      <article class="proof-card">
+        <div class="proof-media">
+          <img
+            src="/images/proof-measure-section.webp"
+            alt="Real browser viewport showing caliper measurement, section cut plane, and assembly tree"
+            width="960"
+            height="600"
+            loading="lazy"
+          />
+        </div>
+        <div class="proof-body">
+          <h3>{data.proofSection.cards[0].title}</h3>
+          <p>{data.proofSection.cards[0].body}</p>
+        </div>
+      </article>
+
+      <article class="proof-card">
+        <div class="proof-media">
+          <img
+            src="/images/proof-stl-editor.webp"
+            alt="Real browser viewport showing STL scaling, plane cut tool, and print volume estimate"
+            width="960"
+            height="600"
+            loading="lazy"
+          />
+        </div>
+        <div class="proof-body">
+          <h3>{data.proofSection.cards[1].title}</h3>
+          <p>{data.proofSection.cards[1].body}</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="privacy-band">
+      <div>
+        <h3>{data.proofSection.privacyBand.heading}</h3>
+        <p>{data.proofSection.privacyBand.body}</p>
+        <ul class="highlight-list">
+          {data.proofSection.privacyBand.highlights.map((item) => (
+            <li>
+              <span class="highlight-check" aria-hidden="true">✓</span>
+              <span>{item}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div class="privacy-preview-frame">
+        <img
+          src="/images/cad-hud-preview.webp"
+          alt="localcadviewer clean browser-local inspection workspace preview"
+          width="960"
+          height="600"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="section-block" aria-labelledby="compare-heading">
+    <span class="section-eyebrow">{data.comparisonSection.eyebrow}</span>
+    <h2 id="compare-heading" class="section-heading">{data.comparisonSection.heading}</h2>
+    <p class="section-intro">{data.comparisonSection.intro}</p>
+
+    <div class="compare-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            {data.comparisonSection.columns.map((col) => (
+              <th scope="col">{col}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {data.comparisonSection.rows.map((row, idx) => (
+            <tr class={idx === 0 ? 'is-self' : ''}>
+              <td>{row.method}</td>
+              <td>{row.filePrivacy}</td>
+              <td>{row.tools}</td>
+              <td>{row.setupTime}</td>
+              <td>{row.bestFor}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section-block" aria-labelledby="faq-heading">
+    <span class="section-eyebrow">{data.faqSection.eyebrow}</span>
+    <h2 id="faq-heading" class="section-heading">{data.faqSection.heading}</h2>
+    <div class="faq-list">
+      {data.faqSection.items.map((item, idx) => (
+        <details class="faq-item" open={idx === 0}>
+          <summary>{item.question}</summary>
+          <p>{item.answer}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+</main>

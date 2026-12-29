@@ -1,0 +1,350 @@
+{
+  "chrome": {
+    "brandName": "localcadviewer.",
+    "privacyBadge": "100% local in your browser · Files never leave your device",
+    "nav": [
+      {
+        "label": "STEP Viewer",
+        "href": "/"
+      },
+      {
+        "label": "STL Viewer",
+        "href": "/stl-viewer/"
+      },
+      {
+        "label": "STL Editor",
+        "href": "/stl-editor/"
+      }
+    ],
+    "toolbar": {
+      "openFile": "Open file",
+      "loadSample": "Load sample part",
+      "resetView": "Reset view",
+      "modelTree": "Assembly tree",
+      "sectionCut": "Section cut",
+      "sectionAxis": "Cut axis",
+      "measure": "Measure",
+      "units": "Units",
+      "unitMm": "mm",
+      "unitInch": "in",
+      "viewMode": "Display",
+      "solid": "Solid",
+      "wireframe": "Wireframe",
+      "dimensions": "Bounding box",
+      "triangles": "Triangles",
+      "volume": "Volume",
+      "filamentEstimate": "Est. filament",
+      "export": "Export",
+      "exportStl": "Export STL",
+      "exportObj": "Export OBJ",
+      "exportGlb": "Export GLB",
+      "scale": "Scale",
+      "rotate": "Rotate",
+      "mirror": "Mirror",
+      "planeCut": "Plane cut",
+      "downloadEditedStl": "Download edited STL"
+    }
+  },
+  "routes": {
+    "home": {
+      "metaTitle": "localcadviewer. — Private STEP & STP 3D Viewer and Converter",
+      "metaDescription": "Open, measure, section, and convert STEP, STP, STL, OBJ, and GLB files directly in your browser. Zero uploads so NDA drawings stay on your machine.",
+      "h1": "Open, measure, and convert STEP files without uploading them",
+      "subtitle": "A fast, browser-local CAD viewer for mechanical engineers, sourcing teams, and makers. Inspect assemblies, take two-point measurements, and export clean STL, OBJ, or GLB files on your own device.",
+      "dropHint": "Drop a .step, .stp, .stl, .obj, or .glb file here, or open the built-in sample part.",
+      "proofSection": {
+        "eyebrow": "Built for daily engineering checks",
+        "heading": "Inspect real parts in seconds, not after a software install",
+        "intro": "Check clearances, wall thickness, and print readiness right next to your quotes and email threads. Everything runs locally inside your browser tab.",
+        "cards": [
+          {
+            "title": "Calipers, section cuts, and assembly tree",
+            "body": "Toggle individual bodies in the assembly tree to see what is hiding underneath. Slice along X, Y, or Z to inspect internal bores and pockets, then snap two-point caliper measurements in millimeters or inches."
+          },
+          {
+            "title": "NDA-safe privacy with instant print checks",
+            "body": "Customer drawings never touch a remote server, so you can open supplier STEP files without worrying about retention policies. Bounding box dimensions, triangle counts, part volume, and filament weight estimates update as soon as a file loads."
+          }
+        ],
+        "privacyBand": {
+          "heading": "Your CAD files stay on your own machine",
+          "body": "No account creation, no cloud storage, and no upload progress bars. Close the tab and the model is gone from memory.",
+          "highlights": [
+            "Zero server uploads",
+            "No account required",
+            "mm & inch readout",
+            "Clean STL / OBJ / GLB export"
+          ]
+        }
+      },
+      "comparisonSection": {
+        "eyebrow": "How it fits your workflow",
+        "heading": "Compare common ways to review CAD files",
+        "intro": "Choose the right tool for the job. Full authoring still belongs in desktop CAD, while quick reviews and conversions should not require a heavy suite or a public upload.",
+        "columns": [
+          "Method",
+          "File Privacy",
+          "STEP & STL Tools",
+          "Setup Time",
+          "Best For"
+        ],
+        "rows": [
+          {
+            "method": "localcadviewer",
+            "filePrivacy": "100% local, zero uploads",
+            "tools": "View, tree, X/Y/Z cut, caliper, export & edit STL",
+            "setupTime": "Open tab, ready immediately",
+            "bestFor": "Quick reviews, RFQ checks, NDA parts, conversions"
+          },
+          {
+            "method": "Desktop CAD Suites",
+            "filePrivacy": "Local on workstation",
+            "tools": "Full parametric modeling, drawings, assemblies",
+            "setupTime": "Heavy install and license sign-in",
+            "bestFor": "Active design edits and manufacturing drawings"
+          },
+          {
+            "method": "Cloud Upload Viewers",
+            "filePrivacy": "Uploaded to third-party servers",
+            "tools": "Basic orbit, zoom, and share links",
+            "setupTime": "Account and upload wait",
+            "bestFor": "Non-confidential parts that need link sharing"
+          },
+          {
+            "method": "Static Screenshot Sharing",
+            "filePrivacy": "Manual email or chat attachment",
+            "tools": "Fixed angle only, no measurements",
+            "setupTime": "Fast to paste, slow to iterate",
+            "bestFor": "One-line status notes with no dimensional checks"
+          }
+        ]
+      },
+      "faqSection": {
+        "eyebrow": "FAQ",
+        "heading": "Common questions",
+        "items": [
+          {
+            "question": "Are my STEP or STL files uploaded to a server?",
+            "answer": "No. Your file is opened and processed locally inside your browser window. Nothing is transmitted over the network, stored in a database, or linked to an account, making it safe for NDA hardware files and supplier quotes."
+          },
+          {
+            "question": "Which 3D file formats can I open here?",
+            "answer": "You can drop in .step, .stp, .stl, .obj, and .glb files. If you want to test the viewport controls first, load the built-in industrial sample part directly from the screen."
+          },
+          {
+            "question": "How do I measure the distance between two points and switch units?",
+            "answer": "Select the Measure tool in the toolbar and click any two points on your part to read the exact distance. Use the mm / in toggle at any time to switch caliper readings and bounding box dimensions between metric and imperial."
+          },
+          {
+            "question": "How do I convert a STEP file into a 3D-printable STL?",
+            "answer": "Open your .step or .stp model, inspect the geometry and overall dimensions, then click Export and choose STL. You can also export clean OBJ or GLB files for rendering, documentation, or downstream review."
+          },
+          {
+            "question": "Can I inspect internal features inside an assembly?",
+            "answer": "Yes. Open the assembly tree to hide or show individual components, switch between solid and wireframe views, and enable X, Y, or Z section cuts to check internal walls, ribs, and bores."
+          }
+        ]
+      }
+    },
+    "stlViewer": {
+      "metaTitle": "localcadviewer. — Free Local STL Viewer & 3D Print Pre-Check",
+      "metaDescription": "Inspect STL meshes in your browser with zero uploads. Check bounding box dimensions, triangle count, volume, estimated filament weight, and section cuts before printing.",
+      "h1": "Inspect STL files and check print specs before slicing",
+      "subtitle": "Verify dimensions, wall clearances, mesh density, and estimated filament usage directly in your browser. Files stay on your computer from start to finish.",
+      "dropHint": "Drop an .stl, .obj, .glb, .step, or .stp file here to inspect it locally.",
+      "proofSection": {
+        "eyebrow": "Pre-print sanity check",
+        "heading": "Catch sizing and geometry surprises before you heat the bed",
+        "intro": "A quick visual check saves hours of failed prints and wasted spool. Rotate freely, slice through dense geometry, and confirm exact part measurements before exporting to your slicer.",
+        "cards": [
+          {
+            "title": "Measure clearances and slice through overhangs",
+            "body": "Use two-point caliper measurement to verify hole spacing and press-fit tolerances in mm or inches. Turn on X, Y, or Z section planes and wireframe mode to check thin walls and hidden cavities."
+          },
+          {
+            "title": "Size, volume, and filament weight at a glance",
+            "body": "See exact bounding box length, width, and height along with triangle count, part volume, and estimated filament grams as soon as the mesh loads—all processed locally so proprietary prototypes stay private."
+          }
+        ],
+        "privacyBand": {
+          "heading": "Made for workshops, print farms, and NDA prototypes",
+          "body": "Whether you are checking a client's print quote or verifying a fixture you modeled yesterday, your STL stays strictly on your own device.",
+          "highlights": [
+            "No file uploads",
+            "Instant bounding box",
+            "Volume & gram estimate",
+            "Solid or wireframe view"
+          ]
+        }
+      },
+      "comparisonSection": {
+        "eyebrow": "Workflow comparison",
+        "heading": "Ways to inspect STL meshes before printing",
+        "intro": "Opening a full slicer or CAD package just to read a part's footprint or triangle count slows down quoting and file triage.",
+        "columns": [
+          "Method",
+          "File Privacy",
+          "STEP & STL Tools",
+          "Setup Time",
+          "Best For"
+        ],
+        "rows": [
+          {
+            "method": "localcadviewer",
+            "filePrivacy": "100% local, zero uploads",
+            "tools": "View, caliper, X/Y/Z cut, volume & filament check",
+            "setupTime": "Instant in browser",
+            "bestFor": "Fast pre-print checks and private quoting"
+          },
+          {
+            "method": "Desktop CAD Suites",
+            "filePrivacy": "Local on workstation",
+            "tools": "Full modeling, limited mesh inspection speed",
+            "setupTime": "Heavy install and startup",
+            "bestFor": "Redesigning parametric source models"
+          },
+          {
+            "method": "Cloud Upload Viewers",
+            "filePrivacy": "Uploaded to third-party servers",
+            "tools": "Basic preview, wait for upload processing",
+            "setupTime": "Upload queue and login",
+            "bestFor": "Public downloads you do not mind uploading"
+          },
+          {
+            "method": "Static Screenshot Sharing",
+            "filePrivacy": "Shared manually as images",
+            "tools": "No scale, no volume, no cut plane",
+            "setupTime": "Manual screenshots per angle",
+            "bestFor": "Quick visual confirmation only"
+          }
+        ]
+      },
+      "faqSection": {
+        "eyebrow": "FAQ",
+        "heading": "STL viewer questions",
+        "items": [
+          {
+            "question": "Does viewing an STL here upload my model anywhere?",
+            "answer": "No. The file is read strictly inside your browser tab and never leaves your computer, which is ideal for client prototypes and proprietary brackets."
+          },
+          {
+            "question": "How accurate is the filament weight estimate?",
+            "answer": "The gram estimate gives you a practical baseline from the solid part volume so you can judge material cost quickly before slicing. Actual spool use will vary with your infill percentage, wall count, and support settings."
+          },
+          {
+            "question": "Why check triangle count before printing?",
+            "answer": "Very low triangle counts can make curved bores print with visible flat facets, while excessively dense meshes slow down slicing. Inspecting the model in wireframe mode helps you spot both immediately."
+          },
+          {
+            "question": "Can I switch measurements between millimeters and inches?",
+            "answer": "Yes. Toggle between mm and in from the toolbar to update both the bounding box dimensions and two-point caliper readings."
+          },
+          {
+            "question": "What if my STL needs resizing or cutting to fit my build plate?",
+            "answer": "Switch to the STL Editor tab to scale, rotate, mirror, or plane-cut your model and download a fresh STL right away."
+          }
+        ]
+      }
+    },
+    "stlEditor": {
+      "metaTitle": "localcadviewer. — Browser STL Editor (Scale, Rotate, Mirror & Cut)",
+      "metaDescription": "Scale, rotate, mirror, and plane-cut STL models directly in your browser without uploading files. Export clean, modified STL meshes immediately.",
+      "h1": "Scale, rotate, mirror, and cut STL files in your browser",
+      "subtitle": "Make practical mesh adjustments before printing without opening heavy CAD software. Apply exact edits locally and export your updated STL in one click.",
+      "dropHint": "Drop an .stl file to edit, or open a .step/.stp file to convert and adjust it.",
+      "proofSection": {
+        "eyebrow": "Quick mesh prep",
+        "heading": "Fix orientation, fit, and split parts without starting over",
+        "intro": "When you only need to scale a part up by two percent, lay it flat, mirror a left bracket into a right bracket, or slice an oversized housing with a plane cut, a full CAD rebuild is overkill.",
+        "cards": [
+          {
+            "title": "Exact orientation, mirroring, and live inspection",
+            "body": "Dial in scale, rotation, and axis mirroring while watching the live bounding box dimensions update in mm or inches. Pair edits with section cuts and two-point caliper checks to verify the final fit before downloading."
+          },
+          {
+            "title": "Private plane cuts with instant STL export",
+            "body": "Trim excess material or split tall prints cleanly along a plane directly in your browser. Because edits happen locally on your device, confidential parts stay off external servers from import to export."
+          }
+        ],
+        "privacyBand": {
+          "heading": "Edit locally, download clean STL output",
+          "body": "No cloud queues, no watermarks, and no subscription paywall to download the file you just fixed.",
+          "highlights": [
+            "Zero server uploads",
+            "Exact scale & rotation",
+            "Instant mirror flip",
+            "Clean plane-cut export"
+          ]
+        }
+      },
+      "comparisonSection": {
+        "eyebrow": "Compare editing options",
+        "heading": "Practical ways to make quick STL edits",
+        "intro": "Dedicated CAD programs excel at rebuilding features from scratch, while quick print prep works best when the tool opens directly in a tab.",
+        "columns": [
+          "Method",
+          "File Privacy",
+          "STEP & STL Tools",
+          "Setup Time",
+          "Best For"
+        ],
+        "rows": [
+          {
+            "method": "localcadviewer",
+            "filePrivacy": "100% local, zero uploads",
+            "tools": "Scale, rotate, mirror, plane cut, instant STL export",
+            "setupTime": "No install, starts in seconds",
+            "bestFor": "Fast print prep and one-off mesh fixes"
+          },
+          {
+            "method": "Desktop CAD Suites",
+            "filePrivacy": "Local on workstation",
+            "tools": "Full modeling, often slow on imported meshes",
+            "setupTime": "Heavy install and updates",
+            "bestFor": "Full parametric redesigns"
+          },
+          {
+            "method": "Cloud Upload Viewers",
+            "filePrivacy": "Uploaded to third-party servers",
+            "tools": "Often view-only or paid export queues",
+            "setupTime": "Upload wait and account",
+            "bestFor": "Sharing previews of non-sensitive files"
+          },
+          {
+            "method": "Static Screenshot Sharing",
+            "filePrivacy": "Manual image exchange",
+            "tools": "No editing or mesh export",
+            "setupTime": "Requires round-trips with designer",
+            "bestFor": "Marking up requested changes"
+          }
+        ]
+      },
+      "faqSection": {
+        "eyebrow": "FAQ",
+        "heading": "STL editor questions",
+        "items": [
+          {
+            "question": "How do I scale or plane-cut an STL in my browser?",
+            "answer": "Drop your .stl file into the viewport, then use the Scale, Rotate, Mirror, or Plane Cut controls to adjust the mesh. Watch the updated bounding box dimensions as you work, then click Download edited STL to save the result."
+          },
+          {
+            "question": "Will my edited STL overwrite the original file?",
+            "answer": "No. Your original file on disk is never modified. Exporting always saves a new .stl file so you can safely keep your source copy."
+          },
+          {
+            "question": "Can I turn a left-hand part into a right-hand part?",
+            "answer": "Yes. Use the Mirror control to flip the mesh along your chosen axis, inspect the orientation in the viewport, and export the mirrored STL."
+          },
+          {
+            "question": "Are my parts uploaded while running a plane cut?",
+            "answer": "No. Every transform, cut, and export happens locally inside your browser tab. Your geometry never leaves your device."
+          },
+          {
+            "question": "Can I start from a STEP file and then edit it as an STL?",
+            "answer": "Yes. Open your .step or .stp file in the STEP Viewer, verify the geometry, export it as an STL, or drop it straight into the STL Editor to scale, rotate, mirror, or plane-cut it before printing."
+          }
+        ]
+      }
+    }
+  }
+}

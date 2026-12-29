@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://localcadviewer.com/sitemap-index.xml

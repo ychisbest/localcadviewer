@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CadWorkbench from '../components/CadWorkbench';
+import AdNativeBanner from '../components/ads/AdNativeBanner.astro';
+import ProofAndSeo from '../components/ProofAndSeo.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { copy } from '../lib/copy';
+
+const data = copy.routes.stlViewer;
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: 'localcadviewer. STL Viewer',
+    applicationCategory: 'DesignApplication',
+    operatingSystem: 'Any (Browser-based)',
+    url: 'https://localcadviewer.com/stl-viewer/',
+    description: data.metaDescription,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: data.faqSection.items.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
+  },
+];
+---
+
+<BaseLayout
+  title={data.metaTitle}
+  description={data.metaDescription}
+  canonicalPath="/stl-viewer/"
+  pageKind="tool"
+  jsonLd={jsonLd}
+>
+  <CadWorkbench client:load route="stlViewer" />
+  <AdNativeBanner />
+  <ProofAndSeo data={data} />
+  <SiteFooter />
+</BaseLayout>
